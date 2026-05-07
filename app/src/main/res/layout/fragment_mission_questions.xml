@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cyber_bg_primary"
+    android:padding="20dp">
+
+    <!-- Progress bar -->
+    <ProgressBar
+        android:id="@+id/progressQuestion"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:progress="25"
+        android:progressTint="@color/cyber_green"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Question number & score -->
+    <TextView
+        android:id="@+id/tvQuestionProgress"
+        style="@style/CyberText.Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Question 1 of 4"
+        android:textColor="@color/text_secondary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/progressQuestion" />
+
+    <TextView
+        android:id="@+id/tvScore"
+        style="@style/CyberText.Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="0/0"
+        android:textColor="@color/cyber_green"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/progressQuestion" />
+
+    <!-- Question text -->
+    <TextView
+        android:id="@+id/tvQuestion"
+        style="@style/CyberText.Subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Question goes here?"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/tvQuestionProgress" />
+
+    <!-- Options container -->
+    <LinearLayout
+        android:id="@+id/llOptions"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="24dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@id/llExplanation"
+        app:layout_constraintTop_toBottomOf="@id/tvQuestion" />
+
+    <!-- Explanation (shown after answering) -->
+    <LinearLayout
+        android:id="@+id/llExplanation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_card"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/btnNext">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💡 Explanation"
+            android:textColor="@color/cyber_yellow"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvExplanation"
+            style="@style/CyberText.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Explanation text"
+            android:textColor="@color/text_secondary" />
+    </LinearLayout>
+
+    <!-- Next / Submit button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNext"
+        style="@style/CyberButton.Primary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="@string/submit_answer"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

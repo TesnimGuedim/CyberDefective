@@ -1,0 +1,63 @@
+com.cyberdetective.app-core-ktx-1.15.0-0 C:\Users\hp\.gradle\caches\8.11.1\transforms\0822c6e65f059c10ae0f60fc2b4ad803\transformed\core-ktx-1.15.0\res
+com.cyberdetective.app-play-services-auth-20.7.0-1 C:\Users\hp\.gradle\caches\8.11.1\transforms\0d4b24b8d57989c832475d8f8be2e85c\transformed\play-services-auth-20.7.0\res
+com.cyberdetective.app-lifecycle-runtime-ktx-release-2 C:\Users\hp\.gradle\caches\8.11.1\transforms\10b165922c647f9a6c374c6d6b21b5a3\transformed\lifecycle-runtime-ktx-release\res
+com.cyberdetective.app-lifecycle-viewmodel-ktx-2.8.7-3 C:\Users\hp\.gradle\caches\8.11.1\transforms\118e1b2062bc390673b762f9007211ce\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.cyberdetective.app-lifecycle-livedata-core-2.8.7-4 C:\Users\hp\.gradle\caches\8.11.1\transforms\14c5fa5aa6103e9e39b19b1b0b13e149\transformed\lifecycle-livedata-core-2.8.7\res
+com.cyberdetective.app-credentials-1.2.0-rc01-5 C:\Users\hp\.gradle\caches\8.11.1\transforms\179c706a3a7c505b2dab70d3b7df278d\transformed\credentials-1.2.0-rc01\res
+com.cyberdetective.app-coordinatorlayout-1.1.0-6 C:\Users\hp\.gradle\caches\8.11.1\transforms\19fb2e0a0206732b5fd32ac4c7fcabd2\transformed\coordinatorlayout-1.1.0\res
+com.cyberdetective.app-fragment-1.6.2-7 C:\Users\hp\.gradle\caches\8.11.1\transforms\1cada7011a9703c9422ce33f6d33cc47\transformed\fragment-1.6.2\res
+com.cyberdetective.app-viewpager2-1.1.0-8 C:\Users\hp\.gradle\caches\8.11.1\transforms\1d55f2eae018441a8d5c6a735751f618\transformed\viewpager2-1.1.0\res
+com.cyberdetective.app-lifecycle-viewmodel-release-9 C:\Users\hp\.gradle\caches\8.11.1\transforms\2b982edb160121e3342542bec482eb7e\transformed\lifecycle-viewmodel-release\res
+com.cyberdetective.app-annotation-experimental-1.4.1-10 C:\Users\hp\.gradle\caches\8.11.1\transforms\2ceba336a8a84fabc8fc6f2db91f1668\transformed\annotation-experimental-1.4.1\res
+com.cyberdetective.app-navigation-common-2.8.5-11 C:\Users\hp\.gradle\caches\8.11.1\transforms\328a04dbffcb0d7aba35f57a9e2bed79\transformed\navigation-common-2.8.5\res
+com.cyberdetective.app-transition-1.5.0-12 C:\Users\hp\.gradle\caches\8.11.1\transforms\3b23ca98aa17ecb84de880fb2aeea2f6\transformed\transition-1.5.0\res
+com.cyberdetective.app-navigation-runtime-2.8.5-13 C:\Users\hp\.gradle\caches\8.11.1\transforms\3d22dd401ae92652f57bffb5745574f3\transformed\navigation-runtime-2.8.5\res
+com.cyberdetective.app-navigation-fragment-ktx-2.8.5-14 C:\Users\hp\.gradle\caches\8.11.1\transforms\40797c5616ef40c1d6a1e9b3f64f30e7\transformed\navigation-fragment-ktx-2.8.5\res
+com.cyberdetective.app-core-runtime-2.2.0-15 C:\Users\hp\.gradle\caches\8.11.1\transforms\42ec12f1fe786e0b1abb01951c389e80\transformed\core-runtime-2.2.0\res
+com.cyberdetective.app-lifecycle-livedata-2.8.7-16 C:\Users\hp\.gradle\caches\8.11.1\transforms\437e83f522ff2498003a1817c6e22d7d\transformed\lifecycle-livedata-2.8.7\res
+com.cyberdetective.app-lifecycle-viewmodel-savedstate-2.8.7-17 C:\Users\hp\.gradle\caches\8.11.1\transforms\49019ff4e9b06bc6cc756ef335425721\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.cyberdetective.app-browser-1.4.0-18 C:\Users\hp\.gradle\caches\8.11.1\transforms\4b79f4cde83443e5b54bf6f76a8c6a4a\transformed\browser-1.4.0\res
+com.cyberdetective.app-lifecycle-livedata-core-ktx-2.8.7-19 C:\Users\hp\.gradle\caches\8.11.1\transforms\4c3e7ec139ac9ec054a056a2fa69adb5\transformed\lifecycle-livedata-core-ktx-2.8.7\res
+com.cyberdetective.app-navigation-ui-ktx-2.8.5-20 C:\Users\hp\.gradle\caches\8.11.1\transforms\50705bad1210882bec7e37e0ccf49da9\transformed\navigation-ui-ktx-2.8.5\res
+com.cyberdetective.app-emoji2-views-helper-1.3.0-21 C:\Users\hp\.gradle\caches\8.11.1\transforms\5abbff345ce1377a4dba54e14f8579db\transformed\emoji2-views-helper-1.3.0\res
+com.cyberdetective.app-constraintlayout-2.2.0-22 C:\Users\hp\.gradle\caches\8.11.1\transforms\5d1d6228ae1ff002d936ff52096c75d2\transformed\constraintlayout-2.2.0\res
+com.cyberdetective.app-lifecycle-process-2.8.7-23 C:\Users\hp\.gradle\caches\8.11.1\transforms\61109cf164e570f698d51767c1f91637\transformed\lifecycle-process-2.8.7\res
+com.cyberdetective.app-firebase-common-21.0.0-24 C:\Users\hp\.gradle\caches\8.11.1\transforms\641d64820f417e288152c7e562e0e194\transformed\firebase-common-21.0.0\res
+com.cyberdetective.app-navigation-fragment-2.8.5-25 C:\Users\hp\.gradle\caches\8.11.1\transforms\67beffe36c7630efd3e8a4b0338866b9\transformed\navigation-fragment-2.8.5\res
+com.cyberdetective.app-play-services-base-18.0.1-26 C:\Users\hp\.gradle\caches\8.11.1\transforms\6bac0e20e569200fa8af86f51e74b4da\transformed\play-services-base-18.0.1\res
+com.cyberdetective.app-drawerlayout-1.1.1-27 C:\Users\hp\.gradle\caches\8.11.1\transforms\6e1b11fc3a5956fd71c161ed26f8dab6\transformed\drawerlayout-1.1.1\res
+com.cyberdetective.app-navigation-common-ktx-2.8.5-28 C:\Users\hp\.gradle\caches\8.11.1\transforms\713c4c2e79bd2553aea625f50c94a5b7\transformed\navigation-common-ktx-2.8.5\res
+com.cyberdetective.app-savedstate-ktx-1.2.1-29 C:\Users\hp\.gradle\caches\8.11.1\transforms\71621351b1c8fd2cda8d1fc84f8f3b7a\transformed\savedstate-ktx-1.2.1\res
+com.cyberdetective.app-lifecycle-livedata-ktx-2.8.7-30 C:\Users\hp\.gradle\caches\8.11.1\transforms\856d70042c1b2de8a111fe81212050c8\transformed\lifecycle-livedata-ktx-2.8.7\res
+com.cyberdetective.app-navigation-runtime-ktx-2.8.5-31 C:\Users\hp\.gradle\caches\8.11.1\transforms\85ff2b8821b78e8bd8afb2ec8456c773\transformed\navigation-runtime-ktx-2.8.5\res
+com.cyberdetective.app-fragment-ktx-1.6.2-32 C:\Users\hp\.gradle\caches\8.11.1\transforms\8cd65120b2be9d37fc61fef96810dafd\transformed\fragment-ktx-1.6.2\res
+com.cyberdetective.app-tracing-1.2.0-33 C:\Users\hp\.gradle\caches\8.11.1\transforms\970e9b693208d0a58ddca2a193f4d5be\transformed\tracing-1.2.0\res
+com.cyberdetective.app-cardview-1.0.0-34 C:\Users\hp\.gradle\caches\8.11.1\transforms\ab92ccdaa925b06e1084b48269f5f51a\transformed\cardview-1.0.0\res
+com.cyberdetective.app-customview-poolingcontainer-1.0.0-35 C:\Users\hp\.gradle\caches\8.11.1\transforms\ad8c6635356c3828f17554fc8a1ac121\transformed\customview-poolingcontainer-1.0.0\res
+com.cyberdetective.app-navigation-ui-2.8.5-36 C:\Users\hp\.gradle\caches\8.11.1\transforms\ae418cc89e2ffa3ffb349e39e708bc3d\transformed\navigation-ui-2.8.5\res
+com.cyberdetective.app-recyclerview-1.3.2-37 C:\Users\hp\.gradle\caches\8.11.1\transforms\b71a28ea9caedc6b94a076bc84573b09\transformed\recyclerview-1.3.2\res
+com.cyberdetective.app-emoji2-1.3.0-38 C:\Users\hp\.gradle\caches\8.11.1\transforms\bb2e19a3e05b445a812bf350e7d759c6\transformed\emoji2-1.3.0\res
+com.cyberdetective.app-core-common-2.0.3-39 C:\Users\hp\.gradle\caches\8.11.1\transforms\c87a51c816afb56cfc7ca5232a0b9da9\transformed\core-common-2.0.3\res
+com.cyberdetective.app-activity-ktx-1.8.0-40 C:\Users\hp\.gradle\caches\8.11.1\transforms\cff4762228e80ed26edda2aa7475beb7\transformed\activity-ktx-1.8.0\res
+com.cyberdetective.app-savedstate-1.2.1-41 C:\Users\hp\.gradle\caches\8.11.1\transforms\dc12fabd2dd1c27a6c840fb4c7b3771e\transformed\savedstate-1.2.1\res
+com.cyberdetective.app-play-services-basement-18.4.0-42 C:\Users\hp\.gradle\caches\8.11.1\transforms\df907cbf9399d67ffb66e3f7b08994a0\transformed\play-services-basement-18.4.0\res
+com.cyberdetective.app-startup-runtime-1.1.1-43 C:\Users\hp\.gradle\caches\8.11.1\transforms\e221f4689c58f3d72f9bc12b64e0b121\transformed\startup-runtime-1.1.1\res
+com.cyberdetective.app-material-1.12.0-44 C:\Users\hp\.gradle\caches\8.11.1\transforms\e2f82cce58b4d96cfa3304e6f1839450\transformed\material-1.12.0\res
+com.cyberdetective.app-slidingpanelayout-1.2.0-45 C:\Users\hp\.gradle\caches\8.11.1\transforms\e363f8e489150f2b38bb2b4c0f3b4e83\transformed\slidingpanelayout-1.2.0\res
+com.cyberdetective.app-activity-1.8.0-46 C:\Users\hp\.gradle\caches\8.11.1\transforms\e43fd429ac408c3e2bacfbd1db811fa8\transformed\activity-1.8.0\res
+com.cyberdetective.app-core-1.15.0-47 C:\Users\hp\.gradle\caches\8.11.1\transforms\e9aab34ec423f98e0a7ee3f0d69bd961\transformed\core-1.15.0\res
+com.cyberdetective.app-profileinstaller-1.4.0-48 C:\Users\hp\.gradle\caches\8.11.1\transforms\ebe5cbe073990caca030c3f0f164fcdd\transformed\profileinstaller-1.4.0\res
+com.cyberdetective.app-credentials-play-services-auth-1.2.0-rc01-49 C:\Users\hp\.gradle\caches\8.11.1\transforms\ecd9c9a1103785f2354fd3ca2db61da2\transformed\credentials-play-services-auth-1.2.0-rc01\res
+com.cyberdetective.app-lottie-6.6.2-50 C:\Users\hp\.gradle\caches\8.11.1\transforms\ed640310938731cdedaa163eb22958ef\transformed\lottie-6.6.2\res
+com.cyberdetective.app-appcompat-resources-1.7.0-51 C:\Users\hp\.gradle\caches\8.11.1\transforms\f0282c3dce38d6dddec83563ac3594df\transformed\appcompat-resources-1.7.0\res
+com.cyberdetective.app-appcompat-1.7.0-52 C:\Users\hp\.gradle\caches\8.11.1\transforms\f075d18383644aae469e7a29122b84a0\transformed\appcompat-1.7.0\res
+com.cyberdetective.app-lifecycle-runtime-release-53 C:\Users\hp\.gradle\caches\8.11.1\transforms\f17f828b9e998b2457f0c6057b769171\transformed\lifecycle-runtime-release\res
+com.cyberdetective.app-window-1.0.0-54 C:\Users\hp\.gradle\caches\8.11.1\transforms\fcb1245ab45518657a2429b536c4945a\transformed\window-1.0.0\res
+com.cyberdetective.app-pngs-55 C:\Users\hp\Downloads\CyberDetectivee_v6_fixed (2)\CyberDetectivee_fixed\app\build\generated\res\pngs\debug
+com.cyberdetective.app-res-56 C:\Users\hp\Downloads\CyberDetectivee_v6_fixed (2)\CyberDetectivee_fixed\app\build\generated\res\processDebugGoogleServices
+com.cyberdetective.app-resValues-57 C:\Users\hp\Downloads\CyberDetectivee_v6_fixed (2)\CyberDetectivee_fixed\app\build\generated\res\resValues\debug
+com.cyberdetective.app-packageDebugResources-58 C:\Users\hp\Downloads\CyberDetectivee_v6_fixed (2)\CyberDetectivee_fixed\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.cyberdetective.app-packageDebugResources-59 C:\Users\hp\Downloads\CyberDetectivee_v6_fixed (2)\CyberDetectivee_fixed\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.cyberdetective.app-debug-60 C:\Users\hp\Downloads\CyberDetectivee_v6_fixed (2)\CyberDetectivee_fixed\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.cyberdetective.app-debug-61 C:\Users\hp\Downloads\CyberDetectivee_v6_fixed (2)\CyberDetectivee_fixed\app\src\debug\res
+com.cyberdetective.app-main-62 C:\Users\hp\Downloads\CyberDetectivee_v6_fixed (2)\CyberDetectivee_fixed\app\src\main\res

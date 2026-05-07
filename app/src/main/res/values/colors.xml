@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Cyber Theme Colors -->
+    <color name="cyber_bg_primary">#0A0E27</color>
+    <color name="cyber_bg_secondary">#121638</color>
+    <color name="cyber_bg_card">#1A1F4A</color>
+    <color name="cyber_bg_card_light">#232860</color>
+
+    <!-- Neon Accent Colors -->
+    <color name="cyber_green">#00FF41</color>
+    <color name="cyber_green_dim">#00CC34</color>
+    <color name="cyber_green_bg">#1A3D2A</color>
+    <color name="cyber_blue">#00D4FF</color>
+    <color name="cyber_blue_dim">#00A8CC</color>
+    <color name="cyber_blue_bg">#0D2D3D</color>
+    <color name="cyber_purple">#BD00FF</color>
+    <color name="cyber_purple_dim">#9500CC</color>
+    <color name="cyber_purple_bg">#2D0D3D</color>
+    <color name="cyber_pink">#FF0080</color>
+    <color name="cyber_pink_dim">#CC0066</color>
+    <color name="cyber_orange">#FF6B00</color>
+    <color name="cyber_yellow">#FFD700</color>
+    <color name="cyber_red">#FF3333</color>
+    <color name="cyber_red_bg">#3D1A1A</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B3D6</color>
+    <color name="text_hint">#6B6F9A</color>
+    <color name="text_on_accent">#0A0E27</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#FF5252</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="info_blue">#2196F3</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#00FF41</color>
+    <color name="gradient_end">#00D4FF</color>
+    <color name="gradient_purple_start">#BD00FF</color>
+    <color name="gradient_purple_end">#00D4FF</color>
+
+    <!-- Overlay -->
+    <color name="overlay_dark">#CC000000</color>
+    <color name="overlay_light">#33FFFFFF</color>
+
+    <!-- Material Colors (overrides) -->
+    <color name="colorPrimary">#00FF41</color>
+    <color name="colorPrimaryVariant">#00CC34</color>
+    <color name="colorOnPrimary">#0A0E27</color>
+    <color name="colorSecondary">#00D4FF</color>
+    <color name="colorSecondaryVariant">#00A8CC</color>
+    <color name="colorOnSecondary">#0A0E27</color>
+    <color name="colorSurface">#121638</color>
+    <color name="colorOnSurface">#FFFFFF</color>
+    <color name="colorError">#FF5252</color>
+    <color name="colorOnError">#FFFFFF</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

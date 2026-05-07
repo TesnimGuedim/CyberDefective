@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">CyberDetective</string>
+
+    <!-- Auth -->
+    <string name="welcome_title">CYBER DETECTIVE</string>
+    <string name="welcome_subtitle">Become a digital hero 🕵️</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="login_title">Welcome Back, Detective</string>
+    <string name="signup_title">Join the Cyber Force</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="login_as_teacher">Login as Teacher</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="role_teen">Teen</string>
+    <string name="role_teacher">Teacher</string>
+    <string name="role_hint">Choose your role</string>
+
+
+    <!-- Home Dashboard -->
+    <string name="home_greeting">Welcome back,</string>
+    <string name="start_investigation">Start Investigation</string>
+    <string name="xp_label">XP</string>
+    <string name="level_label">Level</string>
+    <string name="coins_label">Coins</string>
+    <string name="rank_label">Rank</string>
+    <string name="daily_tip">Daily Cyber Tip</string>
+    <string name="recent_cases">Recent Cases</string>
+    <string name="your_badges">Your Badges</string>
+
+    <!-- Case Map -->
+    <string name="case_map_title">Investigation Map</string>
+    <string name="case_locked">🔒 Locked</string>
+    <string name="case_completed">✅ Completed</string>
+    <string name="case_available">▶ Available</string>
+
+    <!-- Mission -->
+    <string name="mission_briefing">Mission Briefing</string>
+    <string name="evidence_analysis">Evidence Analysis</string>
+    <string name="investigation">Investigation</string>
+    <string name="case_closed">Case Closed</string>
+    <string name="begin_investigation">Begin Investigation</string>
+    <string name="analyze_clues">Analyze Clues</string>
+    <string name="answer_questions">Answer Questions</string>
+    <string name="submit_answer">Submit Answer</string>
+    <string name="next_question">Next Question</string>
+    <string name="view_results">View Results</string>
+    <string name="next_case">Next Case</string>
+    <string name="retry_case">Retry Case</string>
+    <string name="back_to_map">Back to Map</string>
+
+    <!-- Clue Types -->
+    <string name="clue_email">📧 Email Evidence</string>
+    <string name="clue_chat">💬 Chat Log</string>
+    <string name="clue_text">📝 Report</string>
+    <string name="clue_screenshot">📸 Screenshot</string>
+
+    <!-- Results -->
+    <string name="case_passed">🎉 Case Solved!</string>
+    <string name="case_failed">Case Not Solved</string>
+    <string name="score_label">Score</string>
+    <string name="xp_earned">XP Earned</string>
+    <string name="coins_earned">Coins Earned</string>
+    <string name="new_badge">🏅 New Badge Unlocked!</string>
+
+    <!-- Cyra -->
+    <string name="cyra_name">Cyra 🤖</string>
+    <string name="cyra_subtitle">AI Assistant</string>
+    <string name="ask_cyra">Ask Cyra for help</string>
+    <string name="get_hint">Get Hint</string>
+    <string name="close">Close</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="statistics">Statistics</string>
+    <string name="success_rate">Success Rate</string>
+    <string name="cases_completed">Cases Completed</string>
+    <string name="total_xp">Total XP</string>
+    <string name="badges_earned">Badges Earned</string>
+    <string name="weak_topics">Topics to Improve</string>
+    <string name="logout">Logout</string>
+
+    <!-- Learning -->
+    <string name="learning_center">Learning Center</string>
+    <string name="glossary">Glossary</string>
+    <string name="lessons">Lessons</string>
+    <string name="search_glossary">Search glossary…</string>
+
+    <!-- Teacher -->
+    <string name="teacher_dashboard">Teacher Dashboard</string>
+    <string name="create_mission">Create Mission</string>
+    <string name="my_missions">My Missions</string>
+    <string name="student_analytics">Student Analytics</string>
+    <string name="mission_title">Mission Title</string>
+    <string name="mission_story">Mission Story</string>
+    <string name="mission_difficulty">Difficulty</string>
+    <string name="add_clue">Add Clue</string>
+    <string name="add_question">Add Question</string>
+    <string name="save_mission">Save Mission</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_cases">Cases</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- General -->
+    <string name="loading">Loading…</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_empty_fields">Please fill in all fields</string>
+    <string name="error_password_mismatch">Passwords don\'t match</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+</resources>

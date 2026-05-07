@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "679251389441",
+    "project_id": "cyberdetective-be0b3",
+    "storage_bucket": "cyberdetective-be0b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679251389441:android:53be7a3027feb7d9392400",
+        "android_client_info": {
+          "package_name": "com.cyberdetective.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhxf3m-2StFeHapFaEggZm4NRrvghE0QM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

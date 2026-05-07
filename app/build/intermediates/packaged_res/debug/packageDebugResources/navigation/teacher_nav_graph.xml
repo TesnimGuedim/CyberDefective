@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/teacher_nav_graph"
+    app:startDestination="@id/nav_teacher_dashboard">
+
+    <fragment
+        android:id="@+id/nav_teacher_dashboard"
+        android:name="com.cyberdetective.app.ui.teacher.TeacherDashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/nav_teacher_missions"
+        android:name="com.cyberdetective.app.ui.teacher.TeacherMissionsFragment"
+        android:label="Missions" />
+
+    <fragment
+        android:id="@+id/nav_teacher_students"
+        android:name="com.cyberdetective.app.ui.teacher.TeacherStudentsFragment"
+        android:label="Students" />
+
+    <fragment
+        android:id="@+id/nav_teacher_lessons"
+        android:name="com.cyberdetective.app.ui.teacher.TeacherLessonsFragment"
+        android:label="Lessons" />
+
+    <fragment
+        android:id="@+id/nav_teacher_cyra"
+        android:name="com.cyberdetective.app.ui.teacher.TeacherCyraFragment"
+        android:label="Cyra Q&amp;A" />
+
+    <fragment
+        android:id="@+id/nav_create_mission"
+        android:name="com.cyberdetective.app.ui.teacher.CreateMissionFragment"
+        android:label="New Mission">
+        <argument
+            android:name="caseId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_add_lesson"
+        android:name="com.cyberdetective.app.ui.teacher.AddLessonFragment"
+        android:label="Add Lesson" />
+
+</navigation>

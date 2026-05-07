@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#000000</color>
+    <color name="colorError">#FF5252</color>
+    <color name="colorOnError">#FFFFFF</color>
+    <color name="colorOnPrimary">#0A0E27</color>
+    <color name="colorOnSecondary">#0A0E27</color>
+    <color name="colorOnSurface">#FFFFFF</color>
+    <color name="colorPrimary">#00FF41</color>
+    <color name="colorPrimaryVariant">#00CC34</color>
+    <color name="colorSecondary">#00D4FF</color>
+    <color name="colorSecondaryVariant">#00A8CC</color>
+    <color name="colorSurface">#121638</color>
+    <color name="cyber_bg_card">#1A1F4A</color>
+    <color name="cyber_bg_card_light">#232860</color>
+    <color name="cyber_bg_primary">#0A0E27</color>
+    <color name="cyber_bg_secondary">#121638</color>
+    <color name="cyber_blue">#00D4FF</color>
+    <color name="cyber_blue_bg">#0D2D3D</color>
+    <color name="cyber_blue_dim">#00A8CC</color>
+    <color name="cyber_green">#00FF41</color>
+    <color name="cyber_green_bg">#1A3D2A</color>
+    <color name="cyber_green_dim">#00CC34</color>
+    <color name="cyber_orange">#FF6B00</color>
+    <color name="cyber_pink">#FF0080</color>
+    <color name="cyber_pink_dim">#CC0066</color>
+    <color name="cyber_purple">#BD00FF</color>
+    <color name="cyber_purple_bg">#2D0D3D</color>
+    <color name="cyber_purple_dim">#9500CC</color>
+    <color name="cyber_red">#FF3333</color>
+    <color name="cyber_red_bg">#3D1A1A</color>
+    <color name="cyber_yellow">#FFD700</color>
+    <color name="error_red">#FF5252</color>
+    <color name="gradient_end">#00D4FF</color>
+    <color name="gradient_purple_end">#00D4FF</color>
+    <color name="gradient_purple_start">#BD00FF</color>
+    <color name="gradient_start">#00FF41</color>
+    <color name="info_blue">#2196F3</color>
+    <color name="overlay_dark">#CC000000</color>
+    <color name="overlay_light">#33FFFFFF</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="text_hint">#6B6F9A</color>
+    <color name="text_on_accent">#0A0E27</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B3D6</color>
+    <color name="transparent">#00000000</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="fab_margin">16dp</dimen>
+    <string name="add_clue">Add Clue</string>
+    <string name="add_question">Add Question</string>
+    <string name="analyze_clues">Analyze Clues</string>
+    <string name="answer_questions">Answer Questions</string>
+    <string name="app_name">CyberDetective</string>
+    <string name="ask_cyra">Ask Cyra for help</string>
+    <string name="back_to_map">Back to Map</string>
+    <string name="badges_earned">Badges Earned</string>
+    <string name="begin_investigation">Begin Investigation</string>
+    <string name="case_available">▶ Available</string>
+    <string name="case_closed">Case Closed</string>
+    <string name="case_completed">✅ Completed</string>
+    <string name="case_failed">Case Not Solved</string>
+    <string name="case_locked">🔒 Locked</string>
+    <string name="case_map_title">Investigation Map</string>
+    <string name="case_passed">🎉 Case Solved!</string>
+    <string name="cases_completed">Cases Completed</string>
+    <string name="close">Close</string>
+    <string name="clue_chat">💬 Chat Log</string>
+    <string name="clue_email">📧 Email Evidence</string>
+    <string name="clue_screenshot">📸 Screenshot</string>
+    <string name="clue_text">📝 Report</string>
+    <string name="coins_earned">Coins Earned</string>
+    <string name="coins_label">Coins</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="create_mission">Create Mission</string>
+    <string name="cyra_name">Cyra 🤖</string>
+    <string name="cyra_subtitle">AI Assistant</string>
+    <string name="daily_tip">Daily Cyber Tip</string>
+    <string name="email">Email</string>
+    <string name="error_empty_fields">Please fill in all fields</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+    <string name="error_password_mismatch">Passwords don\'t match</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="evidence_analysis">Evidence Analysis</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="full_name">Full Name</string>
+    <string name="gcm_defaultSenderId" translatable="false">679251389441</string>
+    <string name="get_hint">Get Hint</string>
+    <string name="glossary">Glossary</string>
+    <string name="google_api_key" translatable="false">AIzaSyDhxf3m-2StFeHapFaEggZm4NRrvghE0QM</string>
+    <string name="google_app_id" translatable="false">1:679251389441:android:53be7a3027feb7d9392400</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDhxf3m-2StFeHapFaEggZm4NRrvghE0QM</string>
+    <string name="google_storage_bucket" translatable="false">cyberdetective-be0b3.firebasestorage.app</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="home_greeting">Welcome back,</string>
+    <string name="investigation">Investigation</string>
+    <string name="learning_center">Learning Center</string>
+    <string name="lessons">Lessons</string>
+    <string name="level_label">Level</string>
+    <string name="loading">Loading…</string>
+    <string name="login">Login</string>
+    <string name="login_as_teacher">Login as Teacher</string>
+    <string name="login_title">Welcome Back, Detective</string>
+    <string name="logout">Logout</string>
+    <string name="mission_briefing">Mission Briefing</string>
+    <string name="mission_difficulty">Difficulty</string>
+    <string name="mission_story">Mission Story</string>
+    <string name="mission_title">Mission Title</string>
+    <string name="my_missions">My Missions</string>
+    <string name="nav_cases">Cases</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_profile">Profile</string>
+    <string name="new_badge">🏅 New Badge Unlocked!</string>
+    <string name="next_case">Next Case</string>
+    <string name="next_question">Next Question</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="password">Password</string>
+    <string name="profile">Profile</string>
+    <string name="project_id" translatable="false">cyberdetective-be0b3</string>
+    <string name="rank_label">Rank</string>
+    <string name="recent_cases">Recent Cases</string>
+    <string name="retry_case">Retry Case</string>
+    <string name="role_hint">Choose your role</string>
+    <string name="role_teacher">Teacher</string>
+    <string name="role_teen">Teen</string>
+    <string name="save_mission">Save Mission</string>
+    <string name="score_label">Score</string>
+    <string name="search_glossary">Search glossary…</string>
+    <string name="signup">Sign Up</string>
+    <string name="signup_title">Join the Cyber Force</string>
+    <string name="start_investigation">Start Investigation</string>
+    <string name="statistics">Statistics</string>
+    <string name="student_analytics">Student Analytics</string>
+    <string name="submit_answer">Submit Answer</string>
+    <string name="success_rate">Success Rate</string>
+    <string name="teacher_dashboard">Teacher Dashboard</string>
+    <string name="total_xp">Total XP</string>
+    <string name="view_results">View Results</string>
+    <string name="weak_topics">Topics to Improve</string>
+    <string name="welcome_subtitle">Become a digital hero 🕵️</string>
+    <string name="welcome_title">CYBER DETECTIVE</string>
+    <string name="xp_earned">XP Earned</string>
+    <string name="xp_label">XP</string>
+    <string name="your_badges">Your Badges</string>
+    <style name="Base.Theme.MyApplicationpfe" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cyber_green</item>
+        <item name="colorPrimaryContainer">@color/cyber_green_bg</item>
+        <item name="colorOnPrimary">@color/text_on_accent</item>
+        <item name="colorSecondary">@color/cyber_blue</item>
+        <item name="colorSecondaryContainer">@color/cyber_blue_bg</item>
+        <item name="colorOnSecondary">@color/text_on_accent</item>
+        <item name="colorTertiary">@color/cyber_purple</item>
+        <item name="colorTertiaryContainer">@color/cyber_purple_bg</item>
+        <item name="colorSurface">@color/cyber_bg_primary</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/cyber_bg_secondary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorError">@color/error_red</item>
+        <item name="android:windowBackground">@color/cyber_bg_primary</item>
+        <item name="android:statusBarColor">@color/cyber_bg_primary</item>
+        <item name="android:navigationBarColor">@color/cyber_bg_primary</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="23">false</item>
+    </style>
+    <style name="CyberBottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/cyber_bg_secondary</item>
+        <item name="itemIconTint">@color/bottom_nav_colors</item>
+        <item name="itemTextColor">@color/bottom_nav_colors</item>
+    </style>
+    <style name="CyberButton" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/text_on_accent</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+    </style>
+    <style name="CyberButton.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/cyber_green</item>
+        <item name="strokeColor">@color/cyber_green</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="CyberButton.Primary" parent="CyberButton">
+        <item name="backgroundTint">@color/cyber_green</item>
+    </style>
+    <style name="CyberButton.Secondary" parent="CyberButton">
+        <item name="backgroundTint">@color/cyber_blue</item>
+    </style>
+    <style name="CyberCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/cyber_bg_card</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+    <style name="CyberText" parent=""/>
+    <style name="CyberText.Body">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+    <style name="CyberText.Label">
+        <item name="android:textColor">@color/text_hint</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+    <style name="CyberText.Subtitle">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="CyberText.Title">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">sans-serif-bold</item>
+    </style>
+    <style name="CyberTextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/cyber_green</item>
+        <item name="hintTextColor">@color/cyber_green</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+    <style name="Theme.MyApplicationpfe" parent="Base.Theme.MyApplicationpfe"/>
+    <style name="Theme.MyApplicationpfe.Splash" parent="Base.Theme.MyApplicationpfe">
+        <item name="android:windowBackground">@color/cyber_bg_primary</item>
+    </style>
+</resources>

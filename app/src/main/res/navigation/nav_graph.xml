@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.cyberdetective.app.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_caseMap"
+            app:destination="@id/nav_cases"/>
+        <action
+            android:id="@+id/action_home_to_missionStory"
+            app:destination="@id/nav_mission_story"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_cases"
+        android:name="com.cyberdetective.app.ui.casemap.CaseMapFragment"
+        android:label="Cases"
+        tools:layout="@layout/fragment_case_map">
+        <action
+            android:id="@+id/action_cases_to_missionStory"
+            app:destination="@id/nav_mission_story"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_learn"
+        android:name="com.cyberdetective.app.ui.learning.LearningFragment"
+        android:label="Learn"
+        tools:layout="@layout/fragment_learning"/>
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.cyberdetective.app.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile"/>
+
+    <fragment
+        android:id="@+id/nav_mission_story"
+        android:name="com.cyberdetective.app.ui.mission.MissionStoryFragment"
+        android:label="Mission"
+        tools:layout="@layout/fragment_mission_story">
+        <argument
+            android:name="caseIndex"
+            app:argType="integer"
+            android:defaultValue="0"/>
+        <action
+            android:id="@+id/action_story_to_clues"
+            app:destination="@id/nav_mission_clues"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_mission_clues"
+        android:name="com.cyberdetective.app.ui.mission.MissionCluesFragment"
+        android:label="Clues"
+        tools:layout="@layout/fragment_mission_clues">
+        <argument
+            android:name="caseIndex"
+            app:argType="integer"
+            android:defaultValue="0"/>
+        <action
+            android:id="@+id/action_clues_to_questions"
+            app:destination="@id/nav_mission_questions"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_mission_questions"
+        android:name="com.cyberdetective.app.ui.mission.MissionQuestionsFragment"
+        android:label="Questions"
+        tools:layout="@layout/fragment_mission_questions">
+        <argument
+            android:name="caseIndex"
+            app:argType="integer"
+            android:defaultValue="0"/>
+        <action
+            android:id="@+id/action_questions_to_result"
+            app:destination="@id/nav_mission_result"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_mission_result"
+        android:name="com.cyberdetective.app.ui.mission.MissionResultFragment"
+        android:label="Result"
+        tools:layout="@layout/fragment_mission_result">
+        <argument
+            android:name="caseIndex"
+            app:argType="integer"
+            android:defaultValue="0"/>
+        <argument
+            android:name="correctAnswers"
+            app:argType="integer"
+            android:defaultValue="0"/>
+        <argument
+            android:name="totalQuestions"
+            app:argType="integer"
+            android:defaultValue="0"/>
+        <action
+            android:id="@+id/action_result_to_home"
+            app:destination="@id/nav_home"
+            app:popUpTo="@id/nav_home"
+            app:popUpToInclusive="true"/>
+        <action
+            android:id="@+id/action_result_to_cases"
+            app:destination="@id/nav_cases"
+            app:popUpTo="@id/nav_home"/>
+        <action
+            android:id="@+id/action_result_to_nextCase"
+            app:destination="@id/nav_mission_story"
+            app:popUpTo="@id/nav_cases"/>
+    </fragment>
+
+</navigation>

@@ -1,0 +1,130 @@
+[
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_create_mission.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_create_mission.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/activity_login.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_mission_story.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_mission_story.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_teacher_students.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_teacher_students.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_mission_questions.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_mission_questions.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_case_map.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_case_map.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/activity_main.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_teacher_lessons.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_teacher_lessons.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/activity_signup.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/item_glossary.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/item_glossary.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_add_lesson.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_add_lesson.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/activity_teacher_main.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/activity_teacher_main.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_profile.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/item_teacher_student.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/item_teacher_student.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/item_case_card.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/item_case_card.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/item_cyra_qa.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/item_cyra_qa.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/item_teacher_question_input.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/item_teacher_question_input.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/item_lesson.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/item_lesson.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_learning.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_learning.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/item_clue_page.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/item_clue_page.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/activity_splash.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_teacher_cyra.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_teacher_cyra.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/item_teacher_clue_input.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/item_teacher_clue_input.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/item_teacher_mission.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/item_teacher_mission.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_home.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/item_student_detail.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/item_student_detail.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_mission_clues.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_mission_clues.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_mission_result.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_mission_result.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/dialog_cyra.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/dialog_cyra.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/item_badge.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/item_badge.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_teacher_missions.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_teacher_missions.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-mergeDebugResources-59:/layout/fragment_teacher_dashboard.xml",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_teacher_dashboard.xml"
+    }
+]

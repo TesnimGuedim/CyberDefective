@@ -1,0 +1,390 @@
+[
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_xp_progress.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_xp_progress.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_lock.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_case_map.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_case_map.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_dialog_cyra.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/dialog_cyra.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_option_default.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_option_default.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_group_students.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_group_students.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_role_card_normal.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_role_card_normal.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_activity_login.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_cases.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_cases.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_option_selected.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_option_selected.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_activity_main.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_profile.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_gradient_purple.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_gradient_purple.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_mission_task.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_mission_task.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_activity_signup.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_cyra_bot.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_cyra_bot.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_item_teacher_clue_input.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/item_teacher_clue_input.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_app_logo.png.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_app_logo.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_item_teacher_mission.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/item_teacher_mission.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_role_card_teacher.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_role_card_teacher.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_correct_answer.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_correct_answer.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_mission_story.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_mission_story.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_gradient_button.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_gradient_button.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_input_field.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_input_field.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_mission_result.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_mission_result.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_mission_clues.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_mission_clues.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_item_badge.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/item_badge.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_book_learn.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_book_learn.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_learn.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_learn.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_cyra_bubble.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_cyra_bubble.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_lesson_doc.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_lesson_doc.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/menu_teacher_bottom_nav_menu.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/menu/teacher_bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_item_student_detail.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/item_student_detail.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_item_clue_page.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/item_clue_page.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_home.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_shield_home.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_shield_home.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/xml_backup_rules.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_learning.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_learning.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_person_profile.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_person_profile.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_cyra_fab.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_cyra_fab.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_badge_item.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_badge_item.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_teacher_lessons.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_teacher_lessons.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_magnify_case.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_magnify_case.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_wrong_answer.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_wrong_answer.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_xp_track.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_xp_track.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_chart_dashboard.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_chart_dashboard.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/color_bottom_nav_colors.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/color/bottom_nav_colors.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_home.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_teacher_students.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_teacher_students.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/navigation_teacher_nav_graph.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/navigation/teacher_nav_graph.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_main_gradient.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_main_gradient.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/navigation_nav_graph.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_profile.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_card.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_add_lesson.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_add_lesson.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_item_teacher_student.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/item_teacher_student.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_create_mission.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_create_mission.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_activity_teacher_main.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/activity_teacher_main.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_info.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_activity_splash.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_item_lesson.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/item_lesson.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_teacher_dashboard.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_teacher_dashboard.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_item_case_card.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/item_case_card.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_hero_card.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_hero_card.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_teacher_cyra.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_teacher_cyra.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_role_card_selected.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_role_card_selected.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_circle_gradient.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_circle_gradient.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_teacher_missions.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_teacher_missions.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_fragment_mission_questions.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/fragment_mission_questions.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_item_teacher_question_input.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/item_teacher_question_input.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_item_cyra_qa.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/item_cyra_qa.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/xml_data_extraction_rules.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/layout_item_glossary.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/layout/item_glossary.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.cyberdetective.app-main-62:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/menu_teacher_toolbar_menu.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/menu/teacher_toolbar_menu.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_card_highlighted.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_card_highlighted.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_ic_check.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.cyberdetective.app-debug-60:/drawable_bg_bottom_sheet.xml.flat",
+        "source": "com.cyberdetective.app-main-62:/drawable/bg_bottom_sheet.xml"
+    }
+]

@@ -1,0 +1,46 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ── Users ────────────────────────────────────────────────────────────────
+    // Any signed-in user can READ any user doc.
+    //   • Students need this for leaderboard + their own profile.
+    //   • Teachers need this for the students dashboard.
+    // A user can only WRITE (create/update) their OWN document.
+    match /users/{uid} {
+      allow read:   if request.auth != null;
+      allow create: if request.auth != null && request.auth.uid == uid;
+      allow update: if request.auth != null && request.auth.uid == uid;
+      allow delete: if false;
+    }
+
+    // ── Cases (missions) ────────────────────────────────────────────────────
+    // All signed-in users can read cases (students play them).
+    // Any signed-in user whose profile has isTeacher=true can write.
+    // We avoid get() inside the rule to prevent circular permission checks.
+    match /cases/{caseId} {
+      allow read:  if request.auth != null;
+      allow write: if request.auth != null
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.isTeacher == true;
+    }
+
+    // ── Cyra Q&A ─────────────────────────────────────────────────────────────
+    match /cyra_qa/{qaId} {
+      allow read:  if request.auth != null;
+      allow write: if request.auth != null
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.isTeacher == true;
+    }
+
+    // ── Lessons ──────────────────────────────────────────────────────────────
+    match /lessons/{lessonId} {
+      allow read:  if request.auth != null;
+      allow write: if request.auth != null
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.isTeacher == true;
+    }
+
+    // ── Deny everything else ─────────────────────────────────────────────────
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
